@@ -14,6 +14,15 @@ Telegram-бот для управления код-ревью в команде.
 
 ## Установка
 
+## Запуск через Docker
+
+```bash
+ docker compose build --no-cache
+ docker compose up -d
+```
+
+## Альтернативный Запуск
+
 ```bash
 git clone ...
 cd review_bot
